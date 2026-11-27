@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "orbital",
+  "version": "${version}",
+  "name": "Orbital",
+  "description": "Orbital strike fishing rods and special totems.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.orbital.OrbitalMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
